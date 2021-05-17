@@ -70,6 +70,7 @@ Para la barra de navegacion decidimos usar una barra de navegación de la pagina
 ***
 
 <h1>Mapa</h1>
+En el mapa estamos indicando la ubicación de la tienda física de Shirt Planet.
 <h2>CSS:</h2>
 <img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/mapaCSS.jpg">
 <h2>HTML:</h2>
@@ -81,6 +82,7 @@ Para la barra de navegacion decidimos usar una barra de navegación de la pagina
 ***
 
 <h1>Footer</h1>
+Con el footer lo que hemos querido hacer es facilitar las redes sociales de la tienda online: instagram, twitter, whatsapp y correo electrónico para atender a las preguntas o peticiones de los clientes. La estructura que hemos utilizado es de una fila para el título y dos columnas en las que poner las redes sociales junto a sus iconos, cada red social tiene una.
 <h2>CSS:</h2>
 <img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/Footer.jpg">
 <h2>HTML:</h2>
@@ -91,6 +93,7 @@ Para la barra de navegacion decidimos usar una barra de navegación de la pagina
 ***
 
 <h1>Página de productos</h1>
+Es una estructura de dos columnas. En la columna izquierda podemos ver la imagen del producto que queremos comprar, y a la derecha la descripción del producto, junto con las tallas disponibles y el precio.
 <h1>Sección 1</h1>
 <h2>CSS:</h2>
 <img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/ProductosCSS.jpg">
