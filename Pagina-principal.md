@@ -1,11 +1,11 @@
 
-<h1 style="color: red>Página Principal</h1>
+<h1>Página Principal</h1>
 
 <h2> Header:</h2>
 
-<h3> CSS </h3>
+<h3> CSS: </h3>
 <img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/header.JPG">
-### HTML:
+<h3>HTML: </h3>
 <img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/headerhtml.JPG">
-### Resultado:
-<img src>
+<h3>Resultado:</h3>
+<img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/headerResultado.jpg">
