@@ -78,3 +78,11 @@ Para la barra de navegacion decidimos usar una barra de navegación de la pagina
 
 
 ***
+
+<h1>Footer</h1>
+<h2>CSS:</h2>
+<img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/Footer.jpg">
+<h2>HTML:</h2>
+<img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/FooterHTMl.jpg">
+<h2>Resultado:</h2>
+<img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/FooterResultado.jpg">
