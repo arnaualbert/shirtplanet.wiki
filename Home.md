@@ -31,4 +31,4 @@
 <h2>Resultado:</h2>
 <h1>Página de compra</h1>
 <br>
-<h1 style="text-aling="center"">Diseño</h1>
+<h1 style="text-align: center;">>Diseño</h1>
