@@ -16,6 +16,7 @@
 <h2>CSS:</h2>
 <h2>HTML:</h2>
 <h2>Resultado:</h2>
+<h1>Mapa</h1>
 <h2>CSS:</h2>
 <h2>HTML:</h2>
 <h2>Resultado:</h2>
@@ -67,3 +68,13 @@ Para la barra de navegacion decidimos usar una barra de navegación de la pagina
 
 ***
 
+<h1>Mapa</h1>
+<h2>CSS:</h2>
+<img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/mapaCSS.jpg">
+<h2>HTML:</h2>
+<img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/MapaHTML.jpg">
+<h2>Resultado:</h2>
+<img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/MapaResultado.jpg">
+
+
+***
