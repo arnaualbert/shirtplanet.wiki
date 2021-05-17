@@ -1,1 +1,1 @@
-![](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/Web.jpg {width=40px height=400px})
+<img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/Web.jpg" width="60">
