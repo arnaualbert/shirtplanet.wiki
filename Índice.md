@@ -4,7 +4,7 @@
 ## Código:
 ## HTML:
 ## Resultado:
-# Barra de navegación:
+# Barra de navegación
 ## CSS:
 ## HTML:
 ## Resultado:
@@ -12,7 +12,7 @@
 ## CSS:
 ## HTML:
 ## Resultado:
-# Footer:
+# Footer
 ## CSS:
 ## HTML:
 ## Resultado:
