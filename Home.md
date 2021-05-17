@@ -33,6 +33,9 @@
 <h2>HTML:</h2>
 <h2>Resultado:</h2>
 <h1>Página de compra</h1>
+<h2>CSS:</h2>
+<h2>HTML:</h2>
+<h2>Resultado:</h2>
 
 ***
 
