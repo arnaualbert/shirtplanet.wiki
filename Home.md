@@ -111,8 +111,8 @@ Para la barra de navegacion decidimos usar una barra de navegación de la pagina
 
 <h1>Página de compra</h1>
 <h2>CSS:</h2>
-<img src="">
+<img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/compraCSS.JPG">
 <h2>HTML:</h2>
-<img src="">
+<img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/comprahtml.JPG">
 <h2>Resultado:</h2>
-<img src="">
+<img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/CompraResulado.JPG">
