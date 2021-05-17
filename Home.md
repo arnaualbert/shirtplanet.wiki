@@ -91,22 +91,26 @@ Para la barra de navegacion decidimos usar una barra de navegación de la pagina
 
 <h1>Página de productos</h1>
 <h1>Sección 1</h1>
-
 <h2>CSS:</h2>
-<img src="">
+<img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/ProductosCSS.jpg">
 <h2>HTML:</h2>
-<img src="">
+<img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/ProductosHTMS.jpg">
 <h2>Resultado</h2>
-<img src="">
+<img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/ProductosResultado.jpg">
+
+***
+
 <h1>Sección 2</h1>
 <h2>CSS:</h2>
-<img src="">
+<img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/Productos2CSS.jpg">
 <h2>HTML:</h2>
-<img src="">
+<img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/Productos2HTML.jpg">
 <h2>Resultado:</h2>
-<img src="">
-<h1>Página de compra</h1>
+<img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/Productos2Resultado.jpg">
 
+***
+
+<h1>Página de compra</h1>
 <h2>CSS:</h2>
 <img src="">
 <h2>HTML:</h2>
