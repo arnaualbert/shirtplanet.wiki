@@ -40,6 +40,8 @@
 ***
 
 <h1>Diseño</h1>
+<img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/Dise%C3%B1o1.jpeg">
+<img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/Dise%C3%B1o2.jpeg">
 
 ***
 
