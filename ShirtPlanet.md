@@ -9,9 +9,9 @@
 ## - [Barra de navegación](#Barra-de-navegación).
 ## - [Mapa](#mapa).
 ## - [Footer](#footer).
+## - [Página de productos principal](#Página-de-productos-principal).
 ## - [Página de productos](#Página-de-productos).
 ## - [Sección de compra](#Sección-de-compra).
-## - [Página de producto](#Página-de-producto).
 
 ***
 
@@ -102,7 +102,7 @@ html {
     height: 1500px;
 }
 ```
-´´´HTML
+```HTML
 <div class="navbar">
         <a href="#header"><i class="fas fa-arrow-up"></i></a>
         <a href="#section1"><i class="fas fa-male"></i></a>
@@ -111,7 +111,7 @@ html {
         <a href="./Formal/index.html">Formal</a>
         <a href="./Informal/index.html">Informal</a>
 </div>
-´´´
+```
 ## Resultado:
 ![Barra de navegación](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/MenuResultado.jpg)
 
