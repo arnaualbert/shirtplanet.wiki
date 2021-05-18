@@ -271,7 +271,7 @@ Con el footer lo que hemos querido hacer es facilitar las redes sociales de la t
 </div>
 ```
 ## Resultado:
-![Sección de compra](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/Productos2Resultado.jpg)
+![Sección de compra](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/columnas%20de%203.JPG)
 
 ***
 
