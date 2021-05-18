@@ -6,7 +6,7 @@
 ## Indice
 # - [Diseño](#diseño).
 # - [Pagina Principal](#pagina-principal).
-## - [Header](#Header)
+## - [Header](#Header).
 ## - [Barra de navegación](#Barra-de-navegación).
 ## - [Mapa](#mapa).
 ## - [Footer](#footer).
