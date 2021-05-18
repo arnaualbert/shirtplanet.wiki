@@ -63,6 +63,7 @@
 ```
 ## Resultado 
 ![headerResultado](https://user-images.githubusercontent.com/75489909/118665331-82d68e80-b7f2-11eb-8119-7dd8cebeda40.jpg)
+### - [Ir al Indice](#Indice).
 
 ***
 
@@ -114,6 +115,7 @@ html {
 ```
 ## Resultado:
 ![Barra de navegación](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/MenuResultado.jpg)
+### - [Ir al indice](#Indice).
 
 ***
 
@@ -134,6 +136,7 @@ iframe {
 ```
 ## Resultado:
 ![Mapa](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/MapaResultado.jpg)
+### - [Ir al indice](#Indice).
 
 
 ***
@@ -172,6 +175,7 @@ Con el footer lo que hemos querido hacer es facilitar las redes sociales de la t
 ```
 ## Resultado:
 ![Footer](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/FooterResultado.jpg)
+### - [Ir al indice](#Indice).
 
 ***
 
@@ -233,6 +237,7 @@ Con el footer lo que hemos querido hacer es facilitar las redes sociales de la t
 ```
 ## Resultado
 ![Página de productos](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/ProductosResultado.jpg)
+### - [Ir al indice](#Indice).
 
 ***
 
@@ -293,6 +298,7 @@ Con el footer lo que hemos querido hacer es facilitar las redes sociales de la t
 ```
 ## Resultado:
 ![Sección de compra](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/columnas%20de%203.JPG)
+### - [Ir al indice](#Indice).
 
 ***
 
@@ -326,3 +332,4 @@ Es una estructura de dos columnas. En la columna izquierda podemos ver la imagen
 ```
 ## Resultado:
 ![Página de producto](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/CompraResulado.JPG)
+### - [Ir al indice](#Indice).
