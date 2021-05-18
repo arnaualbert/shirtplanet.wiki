@@ -70,7 +70,7 @@ Para la barra de navegacion decidimos usar una barra de navegación de la pagina
 ***
 
 <h1>Mapa</h1>
-En el mapa estamos indicando la ubicación de la tienda física de Shirt Planet.
+En el mapa estamos indicando la ubicación de la tienda física de Shirt Planet para ello fuimos a Google Maps al apartado de compartir ubicación, después dimos insertar codigo y lo insertamos en nuestra web , para el tamaño creamos la etiqueta iframe y le dimos las propiedades para que quede alargado y bajo.
 <h2>CSS:</h2>
 <img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/mapaCSS.jpg">
 <h2>HTML:</h2>
