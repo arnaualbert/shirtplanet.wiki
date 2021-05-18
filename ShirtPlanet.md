@@ -241,7 +241,34 @@ Con el footer lo que hemos querido hacer es facilitar las redes sociales de la t
 
 ````
 ```HTML
-
+<div id="section1" class="row">
+    <div class="column">
+        <div class="nombre">
+            <a href="./pc/m1.html"><img src="./img/chicos/m1.png"></a>
+            <p>Camiseta blanco</p>
+        </div>
+        <div class="nombre">
+            <a href="./pc/m2.html"><img src="./img/chicos/m2.png"></a>
+            <p>Camiseta negra</p>
+        </div>
+        <div class="nombre">
+            <a href="./pc/m3.html"><img src="./img/chicos/m3.png"></a>
+            <p>Camiseta a rallas</p>
+        </div>
+        <div class="nombre">
+            <a href="./pc/m4.html"><img src="./img/chicos/m4.png"></a>
+            <p>Camiseta Negra</p>
+        </div>
+        <div class="nombre">
+            <a href="./pc/m5.html"><img src="./img/chicos/m5.png"></a>
+            <p>Camiseta salmon</p>
+        </div>
+        <div class="nombre">
+            <a href="./pc/m6.html"><img src="./img/chicos/m6.png"></a>
+            <p>Camiseta color gris</p>
+        </div>
+    </div>
+</div>
 ```
 ## Resultado:
 ![Sección de compra](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/Productos2Resultado.jpg)
