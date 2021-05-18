@@ -59,15 +59,7 @@
             <h1 class="headerr">planet</h1>
             <h3 class="headerr">etas de confianza</h3>
         </div>
-    </div>
-    <div class="navbar">
-        <a href="#header"><i class="fas fa-arrow-up"></i></a>
-        <a href="#section1"><i class="fas fa-male"></i></a>
-        <a href="#section2"><i class="fas fa-female"></i></a>
-        <a href="./Frikie/index.html">Friki</a>
-        <a href="./Formal/index.html">Formal</a>
-        <a href="./Informal/index.html">Informal</a>
-    </div>
+</div>
 ```
 ## Resultado 
 ![headerResultado](https://user-images.githubusercontent.com/75489909/118665331-82d68e80-b7f2-11eb-8119-7dd8cebeda40.jpg)
