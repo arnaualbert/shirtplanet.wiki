@@ -76,9 +76,51 @@
 
 # Barra de navegación
 Para la barra de navegacion decidimos usar una barra de navegación de la pagina https://www.w3schools.com/css/css_navbar_horizontal.asp llamado : Sticky Navbar , lo que hicimos nosotros fue modificarlo dando-le los colores de la empresa de camisetas que nos dijeron para asi tenerlo adequado a la web , tambien le añadimos una “funcion” para que el desplazamiento sea “suave” es decir que sea mas lento eso lo hicimos con el html{scroll-behabvior: smooth;}, tambien le añadimos los iconos de font aweasome de la flecha hacia arriba , el hombre y la mujer para indicar los generos y en las paginas secundarias tambien añadimos el icono de la casa para que se diriga ha la casa principal.
-## CSS:
+```CSS
+html {
+    scroll-behavior: smooth;
+}
+
+.navbar {
+    overflow: hidden;
+    background-color: violet;
+    position: sticky;
+    top: 0;
+    width: 100%;
+}
+
+.navbar a {
+    float: left;
+    display: block;
+    color: #f2f2f2;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 17px;
+}
+
+.navbar a:hover {
+    background: #ddd;
+    color: black;
+}
+
+.main {
+    padding: 16px;
+    margin-top: 30px;
+    height: 1500px;
+}
+```
 ![Barra de navegación](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/Menu%20de%20navegacin.JPG)
-## HTML:
+´´´HTML
+ <div class="navbar">
+        <a href="#header"><i class="fas fa-arrow-up"></i></a>
+        <a href="#section1"><i class="fas fa-male"></i></a>
+        <a href="#section2"><i class="fas fa-female"></i></a>
+        <a href="./Frikie/index.html">Friki</a>
+        <a href="./Formal/index.html">Formal</a>
+        <a href="./Informal/index.html">Informal</a>
+    </div>
+´´´
 ![Barra de navegación](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/MenunavHTML.jpg)
 ## Resultado:
 ![Barra de navegación](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/MenuResultado.jpg)
