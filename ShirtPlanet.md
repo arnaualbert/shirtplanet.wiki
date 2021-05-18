@@ -175,8 +175,8 @@ Con el footer lo que hemos querido hacer es facilitar las redes sociales de la t
 
 ***
 
-# Página de productos
-## Sección de compras principal
+# Página de productos principal
+
 ```CSS
 .row:after {
     content: "";
@@ -236,7 +236,7 @@ Con el footer lo que hemos querido hacer es facilitar las redes sociales de la t
 
 ***
 
-# Sección de compra
+# Página de productos
 ```CSS
 
 ````
@@ -275,7 +275,7 @@ Con el footer lo que hemos querido hacer es facilitar las redes sociales de la t
 
 ***
 
-# Página de producto
+# Sección de compra
 Es una estructura de dos columnas. En la columna izquierda podemos ver la imagen del producto que queremos comprar, y a la derecha la descripción del producto, junto con las tallas disponibles y el precio.
 ```CSS
 .column2 img {
