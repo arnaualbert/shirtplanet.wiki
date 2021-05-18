@@ -238,7 +238,28 @@ Con el footer lo que hemos querido hacer es facilitar las redes sociales de la t
 
 # Página de productos
 ```CSS
+.row:after {
+    content: "";
+    display: table;
+    clear: both;
+}
 
+.column {
+    flex: 50%;
+    padding: 5%;
+}
+
+.nombre {
+    width: 16.6%;
+    float: left;
+    text-align: center;
+    color: azure;
+    padding: 5px 5px 10px 5px;
+}
+
+#section1 {
+    background-color: black;
+}
 ````
 ```HTML
 <div id="section1" class="row">
