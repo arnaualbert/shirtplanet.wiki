@@ -176,33 +176,105 @@ Con el footer lo que hemos querido hacer es facilitar las redes sociales de la t
 ***
 
 # Página de productos
-Es una estructura de dos columnas. En la columna izquierda podemos ver la imagen del producto que queremos comprar, y a la derecha la descripción del producto, junto con las tallas disponibles y el precio.
-## Sección 1
-## CSS:
-![Página de productos](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/.column.jpg)
-![Página de productos](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/.columnimg.jpg)
-![Página de productos](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/ProductosCSS.jpg)
-## HTML:
-![Página de productos](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/ProductosHTMS.jpg)
+## Sección de compras principal
+```CSS
+.row:after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.column {
+    flex: 50%;
+    padding: 5%;
+}
+
+.nombre {
+    width: 16.6%;
+    float: left;
+    text-align: center;
+    color: azure;
+    padding: 5px 5px 10px 5px;
+}
+
+#section1 {
+    background-color: black;
+}
+```
+```HTML
+<div id="section1" class="row">
+      <div class="column">
+          <div class="nombre">
+              <a href="./Formal/pc/m1.html"><img src="./img/formal/m1.jpg"></a>
+              <p>Camisa Carvaggio</p>
+          </div>
+          <div class="nombre">
+              <a href="./Formal/pc/m2.html"><img src="./img/formal/m2.jpg"></a>
+              <p>Camisa Off</p>
+          </div>
+          <div class="nombre">
+              <a href="./Formal/pc/m3.html"><img src="./img/formal/m3.jpg"></a>
+              <p>Dematerialization</p>
+          </div>
+          <div class="nombre">
+              <a href="./Formal/pc/m4.html"><img src="./img/formal/m4.jpg"></a>
+              <p>Camisa La Gioconda</p>
+          </div>
+          <div class="nombre">
+              <a href="./Formal/pc/m5.html"><img src="./img/formal/m5.jpg"></a>
+              <p>Camisa Militar</p>
+          </div>
+          <div class="nombre">
+              <a href="./Formal/pc/m6.html"><img src="./img/formal/m6.jpg"></a>
+              <p>Camia blanca</p>
+          </div>
+      </div>
+</div>
+```
 ## Resultado
 ![Página de productos](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/ProductosResultado.jpg)
 
 ***
 
 # Sección de compra
-## CSS:
-![Sección de compra](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/Productos2CSS.jpg)
-## HTML:
-![Sección de compra](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/Productos2HTML.jpg)
+```CSS
+
+````
+```HTML
+
+```
 ## Resultado:
 ![Sección de compra](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/Productos2Resultado.jpg)
 
 ***
 
 # Página de producto
-## CSS:
-![Página de producto](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/compraCSS.JPG)
-## HTML:
-![Página de producto](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/comprahtml.JPG)
+Es una estructura de dos columnas. En la columna izquierda podemos ver la imagen del producto que queremos comprar, y a la derecha la descripción del producto, junto con las tallas disponibles y el precio.
+```CSS
+.column2 img {
+    width: 50%;
+    height: 50%;
+    float: right;
+}
+
+.column2 {
+    width: 50%;
+    padding: 4% 7%;
+    float: left;
+}
+```
+```HTML
+<div id="section1" class="row">
+      <div class="column2 img">
+          <img src="../img/chicas/m1.png" alt="">
+      </div>
+      <div class="column2">
+          <h1>Camiseta</h1>
+          <p>Camiseta de algodón lunar</p>
+          <p>Tallas : XS S M L XL</p>
+          <p>20 €</p>
+      </div>
+</div>
+```
 ## Resultado:
 ![Página de producto](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/CompraResulado.JPG)
