@@ -96,6 +96,8 @@ Con el footer lo que hemos querido hacer es facilitar las redes sociales de la t
 Es una estructura de dos columnas. En la columna izquierda podemos ver la imagen del producto que queremos comprar, y a la derecha la descripción del producto, junto con las tallas disponibles y el precio.
 <h1>Sección 1</h1>
 <h2>CSS:</h2>
+<img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/.column.jpg">
+<img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/.columnimg.jpg">
 <img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/ProductosCSS.jpg">
 <h2>HTML:</h2>
 <img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/ProductosHTMS.jpg">
