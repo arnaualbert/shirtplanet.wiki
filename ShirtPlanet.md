@@ -5,7 +5,6 @@
 ***
 
 ## Indice
-
 ## - [Diseño](#diseño).
 ## - [Pagina Principal](#pagina-principal).
 ## - [Barra de navegación](#Barra-de-navegación).
@@ -26,9 +25,52 @@
 # Pagina Principal
 
 # Header
-## CSS
+```CSS
+.headerl {
+    width: 50%;
+    float: left;
+    background-color: #B15AA1;
+    color: black;
+    text-align: right;
+}
+
+.header2 {
+    width: 50%;
+    float: left;
+    background-color: #B15AA1;
+}
+
+.headerr {
+    width: 50%;
+    float: right;
+    background-color: #000000;
+    color: #B15AA1;
+}
+
+```
 ![header](https://user-images.githubusercontent.com/75489909/118665205-69cddd80-b7f2-11eb-9fa2-7154885317a8.JPG)
-## Html
+```HTML
+<div id="header">
+        <div class="headerl">
+            <h1 class="header2"><img src="img/logo/logo3.png"></h1>
+            <h1 class="headerl">Shirt</h1>
+            <h3 class="headerl">Tu tienda de camis</h3>
+        </div>
+        <div class="headerr">
+            <h1 class="headerr"><img src="img/logo/logo3.png"></h1>
+            <h1 class="headerr">planet</h1>
+            <h3 class="headerr">etas de confianza</h3>
+        </div>
+    </div>
+    <div class="navbar">
+        <a href="#header"><i class="fas fa-arrow-up"></i></a>
+        <a href="#section1"><i class="fas fa-male"></i></a>
+        <a href="#section2"><i class="fas fa-female"></i></a>
+        <a href="./Frikie/index.html">Friki</a>
+        <a href="./Formal/index.html">Formal</a>
+        <a href="./Informal/index.html">Informal</a>
+    </div>
+```
 ![headerhtml](https://user-images.githubusercontent.com/75489909/118665281-794d2680-b7f2-11eb-8716-873b8dbb2e52.JPG)
 ## Resultado 
 ![headerResultado](https://user-images.githubusercontent.com/75489909/118665331-82d68e80-b7f2-11eb-8119-7dd8cebeda40.jpg)
