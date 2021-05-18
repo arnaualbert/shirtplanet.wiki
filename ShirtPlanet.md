@@ -1,5 +1,4 @@
-<p align: "center">
-<img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/portada.JPG"600">
+<p><img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/portada.JPG"600">
 </p>
 
 ***
@@ -48,7 +47,6 @@
 }
 
 ```
-![header](https://user-images.githubusercontent.com/75489909/118665205-69cddd80-b7f2-11eb-9fa2-7154885317a8.JPG)
 ```HTML
 <div id="header">
         <div class="headerl">
@@ -71,7 +69,6 @@
         <a href="./Informal/index.html">Informal</a>
     </div>
 ```
-![headerhtml](https://user-images.githubusercontent.com/75489909/118665281-794d2680-b7f2-11eb-8716-873b8dbb2e52.JPG)
 ## Resultado 
 ![headerResultado](https://user-images.githubusercontent.com/75489909/118665331-82d68e80-b7f2-11eb-8119-7dd8cebeda40.jpg)
 
