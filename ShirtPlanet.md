@@ -67,34 +67,34 @@ Con el footer lo que hemos querido hacer es facilitar las redes sociales de la t
 
 ***
 
-<h1>Página de productos</h1>
+# Página de productos
 Es una estructura de dos columnas. En la columna izquierda podemos ver la imagen del producto que queremos comprar, y a la derecha la descripción del producto, junto con las tallas disponibles y el precio.
-<h1>Sección 1</h1>
-<h2>CSS:</h2>
+## Sección 1
+## CSS:
 <img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/.column.jpg">
 <img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/.columnimg.jpg">
 <img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/ProductosCSS.jpg">
-<h2>HTML:</h2>
+## HTML:
 <img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/ProductosHTMS.jpg">
-<h2>Resultado</h2>
+## Resultado
 <img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/ProductosResultado.jpg">
 
 ***
 
-<h1>Sección de compra</h1>
-<h2>CSS:</h2>
+# Sección de compra
+## CSS:
 <img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/Productos2CSS.jpg">
-<h2>HTML:</h2>
+## HTML:
 <img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/Productos2HTML.jpg">
-<h2>Resultado:</h2>
+## Resultado:
 <img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/Productos2Resultado.jpg">
 
 ***
 
-<h1>Página de producto</h1>
-<h2>CSS:</h2>
+# Página de producto
+## CSS:
 <img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/compraCSS.JPG">
-<h2>HTML:</h2>
+## HTML:
 <img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/comprahtml.JPG">
-<h2>Resultado:</h2>
+## Resultado:
 <img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/CompraResulado.JPG">
