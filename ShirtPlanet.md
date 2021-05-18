@@ -106,7 +106,7 @@ Es una estructura de dos columnas. En la columna izquierda podemos ver la imagen
 
 ***
 
-<h1>Sección 2</h1>
+<h1>Sección de compra</h1>
 <h2>CSS:</h2>
 <img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/Productos2CSS.jpg">
 <h2>HTML:</h2>
@@ -116,7 +116,7 @@ Es una estructura de dos columnas. En la columna izquierda podemos ver la imagen
 
 ***
 
-<h1>Página de compra</h1>
+<h1>Página de producto</h1>
 <h2>CSS:</h2>
 <img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/compraCSS.JPG">
 <h2>HTML:</h2>
