@@ -102,18 +102,16 @@ html {
     height: 1500px;
 }
 ```
-![Barra de navegación](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/Menu%20de%20navegacin.JPG)
 ´´´HTML
- <div class="navbar">
+<div class="navbar">
         <a href="#header"><i class="fas fa-arrow-up"></i></a>
         <a href="#section1"><i class="fas fa-male"></i></a>
         <a href="#section2"><i class="fas fa-female"></i></a>
         <a href="./Frikie/index.html">Friki</a>
         <a href="./Formal/index.html">Formal</a>
         <a href="./Informal/index.html">Informal</a>
-    </div>
+</div>
 ´´´
-![Barra de navegación](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/MenunavHTML.jpg)
 ## Resultado:
 ![Barra de navegación](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/MenuResultado.jpg)
 
@@ -121,10 +119,19 @@ html {
 
 # Mapa
 En el mapa estamos indicando la ubicación de la tienda física de Shirt Planet para ello fuimos a Google Maps al apartado de compartir ubicación, después dimos insertar codigo y lo insertamos en nuestra web , para el tamaño creamos la etiqueta iframe y le dimos las propiedades para que quede alargado y bajo.
-## CSS:
-![Mapa](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/mapaCSS.jpg)
-## HTML:
-![Mapa](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/MapaHTML.jpg)
+```CSS
+iframe {
+    width: 100%;
+    height: 19vw;
+}
+```
+
+```HTML
+<div class="column row">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d11993.41333537582!2d1.977151163097559!3d41.27941397154554!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12a482b9933743e9%3A0x4d72b99ce06e2a20!2sCarrer%20de%20l&#39;Onze%20de%20Setembre%2C%2015%2C%2008860%20Castelldefels%2C%20Barcelona!5e0!3m2!1sca!2ses!4v1620921963684!5m2!1sca!2ses"
+             style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+</div>
+```
 ## Resultado:
 ![Mapa](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/MapaResultado.jpg)
 
@@ -133,10 +140,36 @@ En el mapa estamos indicando la ubicación de la tienda física de Shirt Planet 
 
 # Footer
 Con el footer lo que hemos querido hacer es facilitar las redes sociales de la tienda online: instagram, twitter, whatsapp y correo electrónico para atender a las preguntas o peticiones de los clientes. La estructura que hemos utilizado es de una fila para el título y dos columnas en las que poner las redes sociales junto a sus iconos, cada red social tiene una.
-## CSS:
-![Footer](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/Footer.jpg)
-## HTML:
-![Footer](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/FooterHTMl.jpg)
+```CSS
+#footer {
+    background-color: #B15AA1;
+    color: blanchedalmond;
+    height: 25%;
+}
+```
+```HTML
+<div id="footer" class="row ">
+      <div class="column1">
+          <h1>Gracias por pasaros por nuestra página</h1>
+      </div>
+      <div class="column2">
+          <a href="https://twitter.com/ShirtplanetSmx2" target="_blank">
+              <p>Nuestro Twitter <i class="fab fa-twitter"></i></p>
+          </a>
+          <a href="https://www.instagram.com/shirt_planet_smx2/" target="_blank">
+              <p>Nuestro Instagram <i class="fab fa-instagram"></i></p>
+          </a>
+      </div>
+      <div class="column2">
+          <a href="mailto:shirtplanetsmx2@gmail.com" target="_blank">
+              <p>Envíanos un correo <i class="far fa-envelope-open"></i></p>
+          </a>
+          <a href="https://wa.me/663209421?text=Me%20interesa%20el%20producto%20que%20esta%20en%20venta" target="_blank">
+              <p>whatsapp <i class="fab fa-whatsapp"></i></p>
+          </a>
+      </div>
+</div>
+```
 ## Resultado:
 ![Footer](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/FooterResultado.jpg)
 
