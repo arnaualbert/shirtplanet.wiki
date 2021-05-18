@@ -23,7 +23,7 @@
 
 # Pagina Principal
 
-# Header
+## Header
 ```CSS
 .headerl {
     width: 50%;
