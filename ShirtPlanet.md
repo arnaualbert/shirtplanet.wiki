@@ -4,90 +4,65 @@
 
 ***
 
-<h1>Índice</h1>
-<h1>Diseño</h1>
-<h1>Página Principal</h1>
-<h2>Header:</h2>
-<h2>Código:</h2>
-<h2>HTML:</h2>
-<h2>Resultado:</h2>
-<h1>Barra de navegación</h1>
-<h2>CSS:</h2>
-<h2>HTML:</h2>
-<h2>Resultado:</h2>
-<h1>Mapa</h1>
-<h2>CSS:</h2>
-<h2>HTML:</h2>
-<h2>Resultado:</h2>
-<h1>Footer</h1>
-<h2>CSS:</h2>
-<h2>HTML:</h2>
-<h2>Resultado:</h2>
-<h1>Página de productos</h1>
-<h2>Sección 1:</h2>
-<h2>CSS:</h2>
-<h2>HTML:</h2>
-<h2>Resultado:</h2>
-<h1>Sección 2</h1>
-<h2>CSS:</h2>
-<h2>HTML:</h2>
-<h2>Resultado:</h2>
-<h1>Página de compra</h1>
-<h2>CSS:</h2>
-<h2>HTML:</h2>
-<h2>Resultado:</h2>
+## Indice
+
+## - [Diseño](#diseño).
+## - [Pagina Principal](#pagina-principal).
+## - [Barra de navegacion](#bn).
+## - [Mapa](#mapa).
+## - [Footer](#footer).
+## - [Pagina de productos](#pp).
+## - [Página de compra](#pc).
+
+
+# Diseño
+![diseño1](https://user-images.githubusercontent.com/75489909/118664410-bc5aca00-b7f1-11eb-8df9-d5ff1527450f.JPG)
+![diseño2](https://user-images.githubusercontent.com/75489909/118664426-c086e780-b7f1-11eb-9fea-63a7e2b44dcd.JPG)
 
 ***
 
-<h1>Diseño</h1>
-<img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/dise%C3%B1o1.JPG">
-<img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/dise%C3%B1o2.JPG">
+# Pagina Principal
+
+# Header
+## CSS
+![header](https://user-images.githubusercontent.com/75489909/118665205-69cddd80-b7f2-11eb-9fa2-7154885317a8.JPG)
+## Html
+![headerhtml](https://user-images.githubusercontent.com/75489909/118665281-794d2680-b7f2-11eb-8716-873b8dbb2e52.JPG)
+## Resultado 
+![headerResultado](https://user-images.githubusercontent.com/75489909/118665331-82d68e80-b7f2-11eb-8119-7dd8cebeda40.jpg)
 
 ***
 
-<h1>Página Principal</h1>
-
-<h2> Header:</h2>
-
-<h3> CSS: </h3>
-<img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/header.JPG">
-<h3>HTML: </h3>
-<img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/headerhtml.JPG">
-<h3>Resultado:</h3>
-<img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/headerResultado.jpg">
-
-***
-
-<h1>Barra de navegación</h1>
+# Barra de navegación
 Para la barra de navegacion decidimos usar una barra de navegación de la pagina https://www.w3schools.com/css/css_navbar_horizontal.asp llamado : Sticky Navbar , lo que hicimos nosotros fue modificarlo dando-le los colores de la empresa de camisetas que nos dijeron para asi tenerlo adequado a la web , tambien le añadimos una “funcion” para que el desplazamiento sea “suave” es decir que sea mas lento eso lo hicimos con el html{scroll-behabvior: smooth;}, tambien le añadimos los iconos de font aweasome de la flecha hacia arriba , el hombre y la mujer para indicar los generos y en las paginas secundarias tambien añadimos el icono de la casa para que se diriga ha la casa principal.
-<h2>CSS:</h2>
+## CSS:
 <img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/Menu%20de%20navegacin.JPG">
-<h2>HTML:</h2>
+## HTML:
 <img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/MenunavHTML.jpg">
-<h2>Resultado:</h2>
+## Resultado:
 <img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/MenuResultado.jpg">
 
 ***
 
-<h1>Mapa</h1>
+# Mapa
 En el mapa estamos indicando la ubicación de la tienda física de Shirt Planet para ello fuimos a Google Maps al apartado de compartir ubicación, después dimos insertar codigo y lo insertamos en nuestra web , para el tamaño creamos la etiqueta iframe y le dimos las propiedades para que quede alargado y bajo.
-<h2>CSS:</h2>
+## CSS:
 <img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/mapaCSS.jpg">
-<h2>HTML:</h2>
+## HTML:
 <img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/MapaHTML.jpg">
-<h2>Resultado:</h2>
+## Resultado:
 <img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/MapaResultado.jpg">
 
 
 ***
 
-<h1>Footer</h1>
+# Footer
 Con el footer lo que hemos querido hacer es facilitar las redes sociales de la tienda online: instagram, twitter, whatsapp y correo electrónico para atender a las preguntas o peticiones de los clientes. La estructura que hemos utilizado es de una fila para el título y dos columnas en las que poner las redes sociales junto a sus iconos, cada red social tiene una.
-<h2>CSS:</h2>
+## CSS:
 <img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/Footer.jpg">
-<h2>HTML:</h2>
+## HTML:
 <img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/FooterHTMl.jpg">
-<h2>Resultado:</h2>
+## Resultado:
 <img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/FooterResultado.jpg">
 
 ***
