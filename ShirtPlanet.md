@@ -4,6 +4,7 @@
 ***
 
 ## Indice
+# - [Introducción de el trabajo](#Introducción-de-el-trabajo).
 # - [Diseño](#diseño).
 # - [Pagina Principal](#pagina-principal).
 ## - [Header](#Header).
@@ -13,9 +14,13 @@
 ## - [Página de productos principal](#Página-de-productos-principal).
 ## - [Página de productos](#Página-de-productos).
 ## - [Sección de compra](#Sección-de-compra).
+# - [Webgrafía](#Webgrafía).
 
 ***
+# Introducción de el trabajo
 
+Nuestro proyecto se basa en la creación de una pagina web para una tienda de camisetas, en la web nos han pedido que dispongamos de sus productos con su precio y descripción, su anuncio, su ubicación , que utilizamos los colores de su marca , la creación de un logotipo, y que no utilizemos la fuente Broadway.
+***
 # Diseño
 ![diseño1](https://user-images.githubusercontent.com/75489909/118664410-bc5aca00-b7f1-11eb-8df9-d5ff1527450f.JPG)
 ![diseño2](https://user-images.githubusercontent.com/75489909/118664426-c086e780-b7f1-11eb-9fea-63a7e2b44dcd.JPG)
@@ -334,3 +339,19 @@ Es una estructura de dos columnas. En la columna izquierda podemos ver la imagen
 ## Resultado:
 ![Página de producto](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/CompraResulado.JPG)
 ### - [Ir al indice](#Indice).
+***
+# Webgrafía
+Menú horizontal : 4 MUCHO
+https://www.w3schools.com/css/css_navbar_horizontal.asp
+Carrito: 4 MUCHO
+https://youtu.be/dSbWJAXQ7cA
+Hover: 3 Bastante
+https://www.it-swarm-es.com/es/html/cambiar-imagen-al-pasar-el-mouse/942070459/
+Font Awesome: 4 MUCHO
+https://fontawesome.com/
+Poner whatsapp: 4 MUCHO
+https://faq.whatsapp.com/general/chats/how-to-use-click-to-chat
+Video : 4 MUCHO
+https://www.renderforest.com/es/
+
+
