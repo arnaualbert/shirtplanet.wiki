@@ -14,6 +14,10 @@
 ## - [Página de productos principal](#Página-de-productos-principal).
 ## - [Página de productos](#Página-de-productos).
 ## - [Sección de compra](#Sección-de-compra).
+# - [Conclusión](#Conclusión).
+## - [Conclusión técnica](#Conclusión-técnica).
+## - [Conclusión personal](#Conclusión-personal).
+## - [Conclusión personal](#Conclusión-personal).
 # - [Webgrafía](#Webgrafía).
 
 ***
