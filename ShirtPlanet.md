@@ -17,7 +17,9 @@
 # - [Conclusión](#Conclusión).
 ## - [Conclusión técnica](#Conclusión-técnica).
 ## - [Conclusión personal](#Conclusión-personal).
-## - [Conclusión personal](#Conclusión-personal).
+### - [Conclusión personal Arnau](#Conclusión-personal-Arnau).
+### - [Conclusión personal Iker](#Conclusión-personal-Iker).
+### - [Conclusión personal Julio](#Conclusión-personal-Julio).
 # - [Webgrafía](#Webgrafía).
 
 ***
