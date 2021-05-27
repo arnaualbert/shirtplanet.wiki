@@ -347,25 +347,47 @@ Es una estructura de dos columnas. En la columna izquierda podemos ver la imagen
 ### - [Ir al indice](#Indice).
 ***
 # Webgrafía
+
+
 Menú horizontal : 4 MUCHO
+
 https://www.w3schools.com/css/css_navbar_horizontal.asp
+
 Carrito: 4 MUCHO
+
 https://youtu.be/dSbWJAXQ7cA
+
+
 Hover: 3 Bastante
+
 https://www.it-swarm-es.com/es/html/cambiar-imagen-al-pasar-el-mouse/942070459/
+
 Font Awesome: 4 MUCHO
+
 https://fontawesome.com/
+
 Poner whatsapp: 4 MUCHO
+
 https://faq.whatsapp.com/general/chats/how-to-use-click-to-chat
+
 Video : 4 MUCHO
+
 https://www.renderforest.com/es/
+
 Productos : 4 MUCHO
+
 https://www.off---white.com/en-es/shopping/man/clothing-shirts
+
 https://www.pampling.com/
+
 https://www.elcorteingles.es/
+
 Personalizar la wiki: 3 BASTANTE
+
 https://github.com/tchapi/markdown-cheatsheet
+
 Colgar la web:
+
 https://www.netlify.com/
 
 
