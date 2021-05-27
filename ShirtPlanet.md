@@ -353,5 +353,13 @@ Poner whatsapp: 4 MUCHO
 https://faq.whatsapp.com/general/chats/how-to-use-click-to-chat
 Video : 4 MUCHO
 https://www.renderforest.com/es/
+Productos : 4 MUCHO
+https://www.off---white.com/en-es/shopping/man/clothing-shirts
+https://www.pampling.com/
+https://www.elcorteingles.es/
+Personalizar la wiki: 3 BASTANTE
+https://github.com/tchapi/markdown-cheatsheet
+Colgar la web:
+https://www.netlify.com/
 
 
