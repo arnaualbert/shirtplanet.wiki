@@ -129,7 +129,7 @@ html {
 </div>
 ```
 ## Resultado:
-![Barra de navegación](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/MenuResultado.jpg)
+![Barra de navegación](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/HeaderResultado.JPG)
 ### - [Ir al índice](#Indice).
 
 ***
