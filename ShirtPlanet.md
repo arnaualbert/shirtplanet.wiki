@@ -77,7 +77,7 @@ Nuestro proyecto se basa en la creación de una pagina web para una tienda de ca
 </div>
 ```
 ## Resultado 
-![headerResultado](https://user-images.githubusercontent.com/75489909/118665331-82d68e80-b7f2-11eb-8119-7dd8cebeda40.jpg)
+![headerResultado](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/HeaderResultado1.JPG)
 ### - [Ir al Índice](#Indice).
 
 ***
