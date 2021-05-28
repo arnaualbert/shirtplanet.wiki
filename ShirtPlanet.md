@@ -77,7 +77,7 @@ Nuestro proyecto se basa en la creación de una pagina web para una tienda de ca
 </div>
 ```
 ## Resultado 
-![headerResultado](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/HeaderResultado1.JPG)
+![headerResultado](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/headerResultado.JPG)
 ### - [Ir al Índice](#Indice).
 
 ***
@@ -129,7 +129,7 @@ html {
 </div>
 ```
 ## Resultado:
-![Barra de navegación](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/HeaderResultado.JPG)
+![Barra de navegación](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/MenuResultado.jpg)
 ### - [Ir al índice](#Indice).
 
 ***
