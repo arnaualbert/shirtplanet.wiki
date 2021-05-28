@@ -1,4 +1,4 @@
-<p><img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/portada1.JPG.JPG"600">
+<p><img src="https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/Portada.JPG"600">
 </p>
 
 ***
