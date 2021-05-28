@@ -45,21 +45,22 @@ Nuestro proyecto se basa en la creación de una pagina web para una tienda de ca
     color: black;
     background-color: #B15AA1;
     font-weight: bold;
-    font-family: 'Pattaya', 'sans-serif';
+    font-family: 'Pattaya', sans-serif;
     text-align: center;
     height: 35%;
 }
 
 #header h1 {
-    font-size: 3vw;
+    font-size: 4vw;
 }
 
-#header h2 {
+#header h3 {
     font-size: 2vw;
 }
 
 #header img {
-    width: 10vw;
+    height: 29.5vh !important;
+    width: 15vw;
     float: left;
     position: absolute;
     left: 1%;
