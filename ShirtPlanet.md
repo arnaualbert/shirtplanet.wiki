@@ -31,6 +31,7 @@
 Nuestro proyecto se basa en la creación de una pagina web para una tienda de camisetas, en la web nos han pedido que dispongamos de sus productos con su precio y descripción, su anuncio, su ubicación , que utilizamos los colores de su marca , la creación de un logotipo, y que no utilizemos la fuente Broadway.
 ***
 # Diseño
+Estos fue la idea que tuvimos para las paginas.
 ## Web Principal. 
 ![diseño1](https://user-images.githubusercontent.com/75489909/118664410-bc5aca00-b7f1-11eb-8df9-d5ff1527450f.JPG)
 ## Web productos.
