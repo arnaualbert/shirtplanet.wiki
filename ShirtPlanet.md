@@ -6,6 +6,8 @@
 ## Indice
 # - [Introducción de el trabajo](#Introducción-de-el-trabajo).
 # - [Diseño](#diseño).
+## - [Web Principal](#Web-Principal).
+## - [Web productos](#Web-Productos).
 # - [Pagina Principal](#pagina-principal).
 ## - [Header](#Header).
 ## - [Barra de navegación](#Barra-de-navegación).
@@ -28,7 +30,9 @@
 Nuestro proyecto se basa en la creación de una pagina web para una tienda de camisetas, en la web nos han pedido que dispongamos de sus productos con su precio y descripción, su anuncio, su ubicación , que utilizamos los colores de su marca , la creación de un logotipo, y que no utilizemos la fuente Broadway.
 ***
 # Diseño
+## Web Principal. 
 ![diseño1](https://user-images.githubusercontent.com/75489909/118664410-bc5aca00-b7f1-11eb-8df9-d5ff1527450f.JPG)
+## Web productos.
 ![diseño2](https://user-images.githubusercontent.com/75489909/118664426-c086e780-b7f1-11eb-9fea-63a7e2b44dcd.JPG)
 
 ***
@@ -75,12 +79,12 @@ Nuestro proyecto se basa en la creación de una pagina web para una tienda de ca
 ```
 ## Resultado 
 ![headerResultado](https://user-images.githubusercontent.com/75489909/118665331-82d68e80-b7f2-11eb-8119-7dd8cebeda40.jpg)
-### - [Ir al Indice](#Indice).
+### - [Ir al Índice](#Indice).
 
 ***
 
 # Barra de navegación
-Para la barra de navegacion decidimos usar una barra de navegación de la pagina https://www.w3schools.com/css/css_navbar_horizontal.asp llamado : Sticky Navbar , lo que hicimos nosotros fue modificarlo dando-le los colores de la empresa de camisetas que nos dijeron para asi tenerlo adequado a la web , tambien le añadimos una “funcion” para que el desplazamiento sea “suave” es decir que sea mas lento eso lo hicimos con el html{scroll-behabvior: smooth;}, tambien le añadimos los iconos de font aweasome de la flecha hacia arriba , el hombre y la mujer para indicar los generos y en las paginas secundarias tambien añadimos el icono de la casa para que se diriga ha la casa principal.
+Para la barra de navegación decidimos usar una barra de navegación de la pagina https://www.w3schools.com/css/css_navbar_horizontal.asp llamado : Sticky Navbar , lo que hicimos nosotros fue modificarlo dando-le los colores de la empresa de camisetas que nos dijeron para así tenerlo adecuado a la web , también le añadimos una “función” para que el desplazamiento sea “suave” es decir que sea mas lento eso lo hicimos con el HTML{scroll-behabvior: smooth;}, también le añadimos los iconos de Font Aweasome de la flecha hacia arriba , el hombre y la mujer para indicar los géneros y en las paginas secundarias también añadimos el icono de la casa para que se dirija ha la página principal.
 ```CSS
 html {
     scroll-behavior: smooth;
@@ -127,12 +131,12 @@ html {
 ```
 ## Resultado:
 ![Barra de navegación](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/MenuResultado.jpg)
-### - [Ir al indice](#Indice).
+### - [Ir al índice](#Indice).
 
 ***
 
 # Mapa
-En el mapa estamos indicando la ubicación de la tienda física de Shirt Planet para ello fuimos a Google Maps al apartado de compartir ubicación, después dimos insertar codigo y lo insertamos en nuestra web , para el tamaño creamos la etiqueta iframe y le dimos las propiedades para que quede alargado y bajo.
+En el mapa estamos indicando la ubicación de la tienda física de ShirtPlanet para ello fuimos a Google Maps al apartado de compartir ubicación, después dimos insertar código y lo insertamos en nuestra web , para el tamaño creamos la etiqueta iframe y le dimos las propiedades para que quede alargado y bajo.
 ```CSS
 iframe {
     width: 100%;
@@ -148,13 +152,13 @@ iframe {
 ```
 ## Resultado:
 ![Mapa](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/MapaResultado.jpg)
-### - [Ir al indice](#Indice).
+### - [Ir al índice](#Indice).
 
 
 ***
 
 # Footer
-Con el footer lo que hemos querido hacer es facilitar las redes sociales de la tienda online: instagram, twitter, whatsapp y correo electrónico para atender a las preguntas o peticiones de los clientes. La estructura que hemos utilizado es de una fila para el título y dos columnas en las que poner las redes sociales junto a sus iconos, cada red social tiene una.
+Con el footer lo que hemos querido hacer es facilitar las redes sociales de la tienda online: Instagram, Twitter, WhatsApp y correo electrónico para atender a las preguntas o peticiones de los clientes. La estructura que hemos utilizado es de una fila para el título y dos columnas en las que poner las redes sociales junto a sus iconos, cada red social tiene una.
 ```CSS
 #footer {
     background-color: #B15AA1;
@@ -187,7 +191,7 @@ Con el footer lo que hemos querido hacer es facilitar las redes sociales de la t
 ```
 ## Resultado:
 ![Footer](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/FooterResultado.jpg)
-### - [Ir al indice](#Indice).
+### - [Ir al índice](#Indice).
 
 ***
 
@@ -249,7 +253,7 @@ Con el footer lo que hemos querido hacer es facilitar las redes sociales de la t
 ```
 ## Resultado
 ![Página de productos](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/ProductosResultado.jpg)
-### - [Ir al indice](#Indice).
+### - [Ir al índice](#Indice).
 
 ***
 
@@ -310,7 +314,7 @@ Con el footer lo que hemos querido hacer es facilitar las redes sociales de la t
 ```
 ## Resultado:
 ![Sección de compra](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/columnas%20de%203.JPG)
-### - [Ir al indice](#Indice).
+### - [Ir al índice](#Indice).
 
 ***
 
@@ -344,7 +348,7 @@ Es una estructura de dos columnas. En la columna izquierda podemos ver la imagen
 ```
 ## Resultado:
 ![Página de producto](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/CompraResulado.JPG)
-### - [Ir al indice](#Indice).
+### - [Ir al índice](#Indice).
 ***
 # Webgrafía
 
