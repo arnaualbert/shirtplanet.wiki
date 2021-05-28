@@ -555,8 +555,13 @@ function comprarButtonClicked() {
   shoppingCartItemsContainer.innerHTML = '';
   updateShoppingCartTotal();
 }
-
 ```
+## Resultado:
+![Página de producto](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/carrito%20resultado.JPG)
+### - [Ir al índice](#Indice).
+
+***
+
 # Webgrafía
 
 
