@@ -41,39 +41,37 @@ Nuestro proyecto se basa en la creación de una pagina web para una tienda de ca
 
 ## Header
 ```CSS
-.headerl {
-    width: 50%;
-    float: left;
-    background-color: #B15AA1;
+#header {
     color: black;
-    text-align: right;
-}
-
-.header2 {
-    width: 50%;
-    float: left;
     background-color: #B15AA1;
+    font-weight: bold;
+    font-family: 'Pattaya', 'sans-serif';
+    text-align: center;
+    height: 35%;
 }
 
-.headerr {
-    width: 50%;
-    float: right;
-    background-color: #000000;
-    color: #B15AA1;
+#header h1 {
+    font-size: 3vw;
+}
+
+#header h2 {
+    font-size: 2vw;
+}
+
+#header img {
+    width: 10vw;
+    float: left;
+    position: absolute;
+    left: 1%;
 }
 
 ```
 ```HTML
-<div id="header">
-        <div class="headerl">
-            <h1 class="header2"><img src="img/logo/logo3.png"></h1>
-            <h1 class="headerl">Shirt</h1>
-            <h3 class="headerl">Tu tienda de camis</h3>
-        </div>
-        <div class="headerr">
-            <h1 class="headerr"><img src="img/logo/logo3.png"></h1>
-            <h1 class="headerr">planet</h1>
-            <h3 class="headerr">etas de confianza</h3>
+<div class="flex row" id="header">
+        <div class="column-1">
+            <img src="./img/logo/logo3.png" id="icono">
+            <h1>ShirtPlanet</h1>
+            <h2>Tu tienda de camisetas de confianza</h2>
         </div>
 </div>
 ```
