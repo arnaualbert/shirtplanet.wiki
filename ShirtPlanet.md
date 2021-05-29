@@ -574,11 +574,12 @@ Nosotros sabemos que nuestra web no es funcional al completo debido a que nuestr
 
 # Conclusión personal Arnau
 
-Personalmente este trabajo me ha parecido una vía de aprender mas sobre la creación de una web, he aprendido ha hacer varias cosas con los diferentes códigos que hemos utilizado como el carrito , también he aprendido bastante sobre el uso de GitHub y muchas de sus funciones , sobre todo he aprendido ha investigar para encontrar información y saber aplicarla y que se tiene que ser muy tranquilo por ejemplo en el carro tardamos como unos cuatro días en tenerlo medio funcional y aplicarle los estilos que hemos escogido en la web, también he aprendido a mediar con los compañeros y ha unir ideas para encontrar la solución ha distintos problemas.
+Personalmente este trabajo me ha parecido una vía de aprender mas sobre la creación de una web, he aprendido ha hacer varias cosas con los diferentes códigos que hemos utilizado como el carrito , también he aprendido bastante sobre el uso de GitHub y muchas de sus funciones , sobre todo he aprendido ha investigar para encontrar información y saber aplicarla y que se tiene que ser muy tranquilo por ejemplo en el carro tardamos como unos cuatro días en tenerlo medio funcional y aplicarle los estilos que hemos escogido en la web, también he aprendido a mediar con los compañeros y ha unir ideas para encontrar la solución ha distintos problemas, pero también nos me he dado cuenta de otras cosas que hemos aprendido durante el curso que también nos han servido como por ejemplo la planificación o algunos elementos de HTML y CSS que había aprendido durante el curso.
 
 # Conclusión personal Iker
 
 # Conclusión personal Julio
+### - [Ir al índice](#Indice).
 ***
 # Webgrafía
 
