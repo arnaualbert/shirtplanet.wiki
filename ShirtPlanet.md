@@ -355,6 +355,8 @@ Es una estructura de dos columnas. En la columna izquierda podemos ver la imagen
 ### - [Ir al índice](#Indice).
 ***
 # Carrito de compras
+
+Para el carrito de compras hemos utilizado javascript html y css. En el html jemos dado las clases de item para que se reconocieran como los productos y hemos creado la section de el carrioto para que se añadieran al final de la pagina , en el css hemos dado el tamaño a los productos y a los nombres de los productos y con el javascript hemos copiado un codigo que sus funciones son llamar al producto al final de la pagina, sumar el precio de el producto y que desaparezcan al comprarlo. 
 ```CSS
 .item {
     width: 33%;
