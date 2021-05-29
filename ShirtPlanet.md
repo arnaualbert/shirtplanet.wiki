@@ -564,7 +564,21 @@ function comprarButtonClicked() {
 ### - [Ir al índice](#Indice).
 
 ***
+# Conclusión técnica
 
+Nuestro trabajo ha acabado siendo una pagina web medio funcional debido ha que tenemos una pagina principal con todos los productos divididos entre chicos y chicas un mapa , un enlace ha WhatsApp al correo y a las redes sociales , también tenemos diferentes paginas según el estilo de la ropa que quiera nuestro cliente también dividido entre hombre y mujer y diferentes paginas para cada producto en exclusiva, también hemos intentado tener un carrito medio funcional el cual llama al producto el cual quieres comprar y añade el precio pero no esta en pleno funcionamiento todavía.
+Nosotros sabemos que nuestra web no es funcional al completo debido a que nuestra falta de conocimiento por ejemplo como hemos comentado el carro no esta bien ya que si sales de la pagina en la que estas comprando se borra el cache y no se registran las compras , tampoco hay método de pago pero con mas conocimiento, tiempo y investigación sobre el tema nos hubiera gustado aplicar , también creemos que hay algunos errores que no hemos sabido solucionar de el todo como por ejemplo el media query que a simple vista no esta mal pero si te vas fijando hay pequeños detalles que podríamos haber solucionado o mejorado , también nos hubiera gustado tener una pagina mas interactiva en la cual poder aplicar descuentos y otras cosas que tienen las tiendas en sus webs, también nos hubiera gustado tener el código mas organizado.
+***
+ # Conclusión Personal
+
+# Conclusión Arnau
+
+Personalmente este trabajo me ha parecido una vía de aprender mas sobre la creación de una web, he aprendido ha hacer varias cosas con los diferentes códigos que hemos utilizado como el carrito , también he aprendido bastante sobre el uso de GitHub y muchas de sus funciones , sobre todo he aprendido ha investigar para encontrar información y saber aplicarla y que se tiene que ser muy tranquilo por ejemplo en el carro tardamos como unos cuatro días en tenerlo medio funcional y aplicarle los estilos que hemos escogido en la web, también he aprendido a mediar con los compañeros y ha unir ideas para encontrar la solución ha distintos problemas.
+
+# Conclusión Iker
+
+# Conclusión Julio
+***
 # Webgrafía
 
 
