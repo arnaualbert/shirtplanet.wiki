@@ -705,6 +705,8 @@ function comprarButtonClicked() {
     }
 }
 ```
+
+### - [Ir al Índice](#Indice).
 ***
 # Conclusión técnica
 
