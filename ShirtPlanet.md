@@ -264,6 +264,7 @@ En esta pagina hemos decidido que hayan seis productos por fila divididos en dos
 ***
 
 # Página de productos
+En esta sección hemos decido poner tres productos por fila y dividirlo en secciones de chico y chica también les hemos dado unos efectos al pasar el raton por las imágenes y hemos linkeado las imagenes a sus paginas respectivas
 ```CSS
 .row:after {
     content: "";
