@@ -201,6 +201,8 @@ Con el footer lo que hemos querido hacer es facilitar las redes sociales de la t
 
 # Página de productos principal
 
+En esta pagina hemos decidido que hayan seis productos por fila divididos en dos secciones una de chicos y una de chicas también hemos puesto al final de la pagina un mapa y el video de la tienda en la pagina también tenemos un menú que nos permite ir navegando por las secciones rápidamente
+
 ```CSS
 .row:after {
     content: "";
