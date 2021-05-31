@@ -621,7 +621,7 @@ Personalizar la wiki: 3 BASTANTE
 
 https://github.com/tchapi/markdown-cheatsheet
 
-Colgar la web:
+Colgar la web: 4 MUCHO
 
 https://www.netlify.com/
 
