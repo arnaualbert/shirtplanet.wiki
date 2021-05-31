@@ -29,9 +29,9 @@
 ***
 # Introducción de el trabajo
 
-Nuestro proyecto se basa en la creación de una pagina web para una tienda de camisetas, en la web nos han pedido que dispongamos de sus productos con su precio y descripción, su anuncio, su ubicación , que utilizamos los colores de su marca , la creación de un logotipo, y que no utilicemos la fuente Broadway.
+Nuestro proyecto se basa en la creación de una pagina web para una tienda de camisetas en Castelldefels, en la web nos han pedido que dispongamos de sus productos con su precio y descripción, su anuncio, su ubicación , que utilizamos los colores de su marca , la creación de un logotipo, y que no utilicemos la fuente Broadway también hemos echo una pagina individual para cada producto.
 
-Our project is based on the creation of a website for a t-shirt store, on the web they have asked us to have their products with their price and description, their advertisement, their location, that we use the colors of their brand, the creation of a logo, and that we do not use the Broadway font.
+Our project is the creation of a website for a t-shirt store in Castelldefels, on the web they have asked us to have their products with their price and description, their advertisement, their location, that we use the colors of their brand, the creation of a logo, and that we do not use the Broadway font we have also made an individual page for each product.
 
 El nostre projecte es basa en la creació d'una pàgina web per a una botiga de samarretes, a la web ens han demanat que disposem dels seus productes amb el seu preu i descripció, el seu anunci, la seva ubicació, que utilitzem els colors de la seva marca, la creació d'un logotip, i que no utilitzem la font Broadway.
 
