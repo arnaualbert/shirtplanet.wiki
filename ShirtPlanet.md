@@ -17,6 +17,7 @@
 ## - [Página de productos](#Página-de-productos).
 ## - [Sección de compra](#Sección-de-compra).
 ## - [Carrito de compras](#Carrito-de-compras).
+## - [Media query](#Media-query).
 # - [Conclusión](#Conclusión).
 ## - [Conclusión técnica](#Conclusión-técnica).
 ## - [Conclusión personal](#Conclusión-personal).
@@ -565,7 +566,145 @@ function comprarButtonClicked() {
 ## Resultado:
 ![Página de producto](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/carrito%20resultado.JPG)
 ### - [Ir al índice](#Indice).
-
+***
+# Media query
+ En el Media query hemos decidido hacer que en la pagina principal se vean dos productos por fila , que en las paginas de los productos se vean tres productos por linea y que en las paginas de información de los productos se vea la imagen con la descripción al lado.
+```CSS 
+@media only screen and (max-width: 750px) {
+    /* encabezado */
+    #header img {
+        height: 9vh !important;
+    }
+    #header h1 {
+        font-size: 6vw;
+    }
+    #header h3 {
+        font-size: 4vw;
+    }
+    /* imagenes */
+    .column img {
+        width: 49%;
+    }
+    #icono {
+        height: 5vh;
+        width: 10vw;
+    }
+    .nombre img {
+        width: 100%;
+    }
+    .column2 img {
+        width: 100%;
+    }
+    img {
+        height: 30vh !important;
+        /*       width: 6vw; */
+    }
+    /* iframe */
+    iframe {
+        width: 100%;
+        height: 50vw;
+    }
+    /* columnas */
+    .column2 {
+        width: 50%;
+    }
+    /* reglas de texto */
+    .column2 h1 {
+        font-size: 4vw;
+    }
+    .column2 p {
+        font-size: 4vw;
+        display: block;
+    }
+    .nombre {
+        width: 49%;
+        float: left;
+        text-align: center;
+        color: azure;
+    }
+    #footer h1 {
+        font-size: 4.5vw;
+    }
+    #footer p {
+        font-size: 3.25vw;
+    }
+    /* menú */
+}
+```
+```CSS
+@media only screen and (max-width: 750px) {
+    /* clear */
+    .clear {
+        clear: none;
+    }
+    .clearp {
+        clear: both;
+    }
+    /* clear */
+    #header h1 {
+        font-size: 4vw;
+    }
+    #header h2 {
+        font-size: 3vw;
+    }
+    #header img {
+        width: 14vw;
+    }
+    .column img {
+        width: 49%;
+    }
+    .column2 {
+        width: 50%;
+        padding-right: 10px;
+        padding-left: 10px;
+    }
+    .column2 h1 {
+        font-size: 4vw;
+    }
+    .column2 p {
+        font-size: 4vw;
+        display: block;
+    }
+    .column2 img {
+        width: 100%;
+    }
+    iframe {
+        width: 100%;
+        height: 50vw;
+    }
+    .nombre {
+        width: 33.3%;
+        float: left;
+        text-align: center;
+        color: azure;
+        /*         padding: 5px 5px 10px 5px; */
+    }
+    #footer h1 {
+        font-size: 4.5vw;
+    }
+    #footer p {
+        font-size: 3.25vw;
+    }
+    .nombre img {
+        width: 100%;
+    }
+    #footer h1 {
+        font-size: 4.5vw;
+    }
+    #footer p {
+        font-size: 3.25vw;
+    }
+    #section1 button {
+        width: 60%;
+    }
+    #section2 button {
+        width: 60%;
+    }
+    .items p {
+        font-size: small;
+    }
+}
+```
 ***
 # Conclusión técnica
 
