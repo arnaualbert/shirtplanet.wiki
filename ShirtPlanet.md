@@ -583,6 +583,8 @@ Personalmente este trabajo me ha parecido una vía de aprender mas sobre la crea
 Yo creo que este trabajo me ha servido para aprender mucho acerca de el desarrollo de una pagina web , por ejemplo me he dado cuenta que diseñando la web y organizándome las cosas salen mejor que hacerlo improvisado y también se acaba ganando y aprovechando el tiempo al máximo también he aprendido a buscar soluciones con mis compañeros y a poner en común nuestras ideas para así mejorar y rectificar los defectos que nos han surgido.
  
 # Conclusión personal Julio
+
+Este trabajo me ha servido para aprender muchas cosas para hacer las paginas web mas dinámicas y mas interactivas como por ejemplo he aprendido ha hacer que cuando el raton le pase por encima de una foto la foto cambie al instante y también he aprendido a coordinarme mejor con los compañeros ya que cuando hacíamos el código teníamos que irnos comunicando los cambios y ponernos de acuerdo con todo lo que haciamos
 ### - [Ir al índice](#Indice).
 ***
 # Webgrafía
