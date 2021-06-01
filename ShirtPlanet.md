@@ -52,7 +52,6 @@ Estos fue la idea que tuvimos para las paginas.
 ## Header
 El encabezado tiene la combinación de colores que nos encargaron los dueños de la tienda (#B15AA1 y Negro). En él tenemos el nombre de la tienda junto a su nuevo slogan y logo. Las letras están alineadas en el centro y la imagen a la izquierda para que tengan mayor visibilidad.
 
-#Diseño
 ```CSS
 #header {
     color: black;
