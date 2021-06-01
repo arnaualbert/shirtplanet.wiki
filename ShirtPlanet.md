@@ -15,6 +15,7 @@
 ## - [Footer](#footer).
 ## - [Página de productos principal](#Página-de-productos-principal).
 ## - [Página de productos](#Página-de-productos).
+## - [Transición de imagen al pasar el mouse](#Transición-de-imagen-al-pasar-el-mouse)
 ## - [Sección de compra](#Sección-de-compra).
 ## - [Carrito de compras](#Carrito-de-compras).
 ## - [Media query](#Media-query).
@@ -328,6 +329,35 @@ En esta sección hemos decido poner tres productos por fila y dividirlo en secci
 ```
 ## Resultado:
 ![Sección de compra](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/columnas%20de%203.JPG)
+### - [Ir al índice](#Indice).
+
+***
+
+# Transición de imagen al pasar el mouse
+```css
+
+.effect img.image {
+    /*type your css here which you want to use for both*/
+}
+
+.effect:hover a.image {
+    display: none;
+}
+
+.effect a.hover {
+    display: none;
+}
+
+.effect:hover a.hover {
+    display: block;
+}
+```
+```HTML
+<div class="effect">
+ <a href="./pc/f1.html" class="image"><img class="item-image image" src="./img/chicas/m1.png"></a>
+ <a href="./pc/f1.html" class="hover"><img class="image hover" src="./img/chicas/m1.2.png"></a>
+</div>
+```
 ### - [Ir al índice](#Indice).
 
 ***
