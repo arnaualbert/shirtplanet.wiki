@@ -334,6 +334,7 @@ En esta sección hemos decido poner tres productos por fila y dividirlo en secci
 ***
 
 # Transición de imagen al pasar el mouse
+Con esta transición lo que logramos es que cuando el mouse pasa por encima de la imagen la imagen cambia y así se ve el otro lado de el producto
 ```css
 
 .effect img.image {
