@@ -359,6 +359,9 @@ Con esta transición lo que logramos es que cuando el mouse pasa por encima de l
  <a href="./pc/f1.html" class="hover"><img class="image hover" src="./img/chicas/m1.2.png"></a>
 </div>
 ```
+## Resultado:
+![Sección de compra](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/cambio.JPG)
+![Sección de compra](https://github.com/arnaualbert/shirtplanet/blob/main/img%20documentacion/cambiod1.JPG)
 ### - [Ir al índice](#Indice).
 
 ***
